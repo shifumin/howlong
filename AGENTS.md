@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 A personal time-tracking PWA for everyday activities (record durations, see
 average/median, set a planned time). Single `index.html` (inline CSS) + a
@@ -12,7 +12,7 @@ on the next deploy. All source changes go in **`app.ts`**.
 
 ## Build
 
-Node commands run via `mise exec --` (see global CLAUDE.md).
+Node commands run via `mise exec --` (see the global agent instructions).
 
 ```bash
 mise exec -- npm install      # first time: install TypeScript
@@ -78,7 +78,7 @@ gh release edit v1.3.2 --notes-file notes.md
 
 ## Conventions
 
-- Commits: Conventional Commits, English (per global CLAUDE.md).
+- Commits: Conventional Commits, English (per the global agent instructions).
 - TypeScript runs in `strict` mode (`tsconfig.json`). Keep it compiling cleanly.
 - All time values are in **minutes**, with a **1-minute minimum** at every entry
   point (timer stop, manual add, edit, import) — no 0-minute records.
